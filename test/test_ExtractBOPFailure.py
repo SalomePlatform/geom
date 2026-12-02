@@ -21,7 +21,7 @@
 
 from inspect import getfile
 from os.path import abspath, dirname, join
-from salome.kernel import salome
+import salome
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

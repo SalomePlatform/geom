@@ -19,12 +19,12 @@
 #
 
 import sys
-from salome.kernel import salome
+import salome
 
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 import math
-from salome.kernel import SALOMEDS
+import SALOMEDS
 import time
 
 geompy = None

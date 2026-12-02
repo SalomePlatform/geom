@@ -18,10 +18,10 @@
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
 
-from salome.kernel import salome
+import salome
 salome.salome_init()
 
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 import math
 geompy = geomBuilder.New()

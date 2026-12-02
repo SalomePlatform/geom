@@ -26,7 +26,7 @@
 #  Author : Damien COQUERET, Open CASCADE
 #  Module : GEOM
 #
-from salome.kernel import salome
+import salome
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

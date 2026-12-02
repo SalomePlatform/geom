@@ -1,7 +1,6 @@
 # Sewing
 
-from salome.kernel import salome
-import math
+import salome, math
 salome.salome_init_without_session()
 from salome.geom import geomBuilder
 

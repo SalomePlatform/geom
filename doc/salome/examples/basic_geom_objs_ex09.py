@@ -1,12 +1,12 @@
 # Creation of a Local Coordinate System
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 import math
-from salome.kernel import SALOMEDS
+import SALOMEDS
 
 #Create vertexes, vectors and shapes to construct local CS
 Vertex_1 = geompy.MakeVertex(50, 50, 50)

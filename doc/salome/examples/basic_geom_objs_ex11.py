@@ -20,9 +20,9 @@
 
 import unittest
 
-from salome.kernel import salome
+import salome
 salome.salome_init()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

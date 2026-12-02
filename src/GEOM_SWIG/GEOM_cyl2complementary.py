@@ -31,14 +31,14 @@
 # Import
 # ------
 #
-from salome.kernel import salome
+import salome
 salome.salome_init()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 
 geomgui = salome.ImportComponentGUI("GEOM") 
-from salome.kernel import salome_ComponentGUI
+import salome_ComponentGUI
 def addToStudy(shape, name):
     i = geompy.addToStudy(shape, name)
     salome.sg.updateObjBrowser()

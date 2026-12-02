@@ -1,11 +1,11 @@
 # Restore presentation parameters and sub-shapes
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
-from salome.kernel import SALOMEDS
+import SALOMEDS
 
 # create a box and a cylinder
 box = geompy.MakeBoxDXDYDZ(200, 200, 200)

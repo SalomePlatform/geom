@@ -2,9 +2,9 @@
 
 import math
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

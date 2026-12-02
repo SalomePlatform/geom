@@ -1,10 +1,10 @@
 # Sample: KindOfShape method for Edges
 
-from salome.kernel import salome
+import salome
 from inspect import getfile
 from os.path import abspath, dirname, join
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()

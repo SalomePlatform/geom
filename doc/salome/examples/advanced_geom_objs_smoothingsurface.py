@@ -1,4 +1,4 @@
-from salome.kernel import salome, GEOM
+import salome, GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

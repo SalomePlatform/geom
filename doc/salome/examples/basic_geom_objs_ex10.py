@@ -1,12 +1,12 @@
 # Creation of a Surface From Face
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 import math
-from salome.kernel import SALOMEDS
+import SALOMEDS
 
 # Create Vertices, Edges, Wire, Face and Disk
 Vertex_1 = geompy.MakeVertex(0,    0, 0)

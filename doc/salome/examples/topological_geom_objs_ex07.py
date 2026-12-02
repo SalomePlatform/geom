@@ -1,8 +1,8 @@
 # Creation of a Solid(s) from connected faces
 
-from salome.kernel import salome
+import salome
 salome.salome_init()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 gg = salome.ImportComponentGUI("GEOM")

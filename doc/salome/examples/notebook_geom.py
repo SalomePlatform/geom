@@ -1,11 +1,11 @@
 # Using SALOME NoteBook
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
-from salome.kernel import salome_notebook
+import salome_notebook
 gg = salome.ImportComponentGUI("GEOM")
 
 # set variables

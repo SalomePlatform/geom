@@ -30,9 +30,9 @@
 #==============================================================================
 # Geometrie du cas test
 #
-from salome.kernel import salome
+import salome
 salome.salome_init()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 #
@@ -167,7 +167,7 @@ assemblageId = geompy.addToStudy(assemblage, "assemblage")
 # Display
 #
 gg = salome.ImportComponentGUI("GEOM")
-from salome.kernel import salome_ComponentGUI
+import salome_ComponentGUI
 if not isinstance(gg, type(salome_ComponentGUI)):
     gg.initGeomGen()
     gg.createAndDisplayGO(baseId)

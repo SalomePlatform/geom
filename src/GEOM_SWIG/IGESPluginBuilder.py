@@ -18,7 +18,7 @@
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
 
-from salome.kernel.GEOM import IIGESOperations
+from GEOM import IIGESOperations
 
 # Engine Library Name
 __libraryName__ = "IGESPluginEngine"

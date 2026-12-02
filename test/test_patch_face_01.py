@@ -30,9 +30,9 @@ def CompareAreaAfterPatchFace( originalFace, patchFaceResult, eps=1e-06 ):
         return geompy.BasicProperties(originalFace)[1] - (geompy.BasicProperties(patchFaceResult[0])[1] - areaOfHoles) <= eps
 
 import math
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 

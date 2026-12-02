@@ -58,9 +58,11 @@ def generate(plugin_name, output):
           pass
 
     plugin_module_name = plugin_name + "Builder"
+    plugin_module = "salome.{}.{}".format(plugin_name, plugin_module_name)
     import_str = "from salome.{} import {}".format(plugin_name, plugin_module_name)
     execLine = "from salome.{} import {}\n" \
-               "mod = {}".format(plugin_name, plugin_module_name, plugin_module_name)
+               "import {}\n" \
+               "mod = {}".format(plugin_name, plugin_module_name, plugin_module, plugin_module)
     print(execLine)
     namespace = {}
     exec(execLine , namespace)

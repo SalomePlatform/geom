@@ -21,7 +21,7 @@
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
 
-from salome.kernel import salome_version
+import salome_version
 
 def TestMeasureOperations (geompy, math):
 
